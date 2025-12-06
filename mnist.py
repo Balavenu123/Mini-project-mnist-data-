@@ -241,12 +241,13 @@ class MNIST():
 
 if __name__=="__main__":
   try:
-    train_data='D:\Projects\mnist\mnist_train.csv'
-    test_data='D:\Projects\mnist\mnist_test.csv'
+    train_data=r"D:\Projects\mnist\mnist_train.csv"
+    test_data=r"D:\Projects\mnist\mnist_test.csv"
     obj = MNIST(train_data,test_data)
     obj.algo()
 
 
   except Exception as e:
     ex_type,ex_msg,ex_line=sys.exc_info()
+
     print(f"Error Type : {ex_type} Error Message : {ex_msg} in Line : {ex_line.tb_lineno}")
